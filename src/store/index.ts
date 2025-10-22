@@ -1,9 +1,9 @@
 import { configureStore } from "@reduxjs/toolkit";
-import adjListReducer from "./adjListSlice";
+import graphDSReducer from "./graphDSSlice";
 
 export const store = configureStore({
 	reducer: {
-		adjList: adjListReducer,
+		graphDS: graphDSReducer,
 	},
 });
 

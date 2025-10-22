@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import { store } from "./store";
 import { Provider } from "react-redux";
 import Input from "./pages/Input.tsx";
+import Visualize from "./pages/Visualize.tsx";
 
 createRoot(document.getElementById("root")!).render(
 	<StrictMode>
@@ -12,6 +13,7 @@ createRoot(document.getElementById("root")!).render(
 			<BrowserRouter>
 				<Routes>
 					<Route path="/" element={<Input />} />
+					<Route path="/visualize" element={<Visualize />} />
 				</Routes>
 			</BrowserRouter>
 		</Provider>

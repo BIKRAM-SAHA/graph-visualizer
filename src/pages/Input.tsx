@@ -1,8 +1,14 @@
 import { useState } from "react";
 import { useAppDispatch } from "../store/hooks";
-import { change } from "../store/adjListSlice";
+import { change } from "../store/graphDSSlice";
 import { toAdjMat } from "../utils/adjMat";
 import { useNavigate } from "react-router";
+
+const EG = `eg: 
+h,j,k
+0,1,1
+1,0,1
+0,0,1`;
 
 function Input() {
 	const [error, setError] = useState<string | null>(null);
@@ -30,6 +36,7 @@ function Input() {
 					rows={20}
 					value={text}
 					onChange={(e) => setText(e.target.value)}
+					placeholder={EG}
 				/>
 				<p className="text-error">{error}</p>
 				<button className="btn btn-primary" onClick={handleSubmit}>
